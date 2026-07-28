@@ -468,6 +468,239 @@ img { max-width: 100%; display: block; }
     margin: 0;
 }
 
+/* ============ Hobby cards (Over mij page) ============ */
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+    justify-content: center;
+    gap: 20px;
+}
+.hobby-card {
+    background: var(--surface);
+    border: 1px solid var(--surface-line);
+    padding: 24px;
+}
+.hobby-card--photo {
+    padding: 0;
+    overflow: hidden;
+}
+.hobby-card--photo .hobby-photo {
+    width: 100%;
+    height: 150px;
+    overflow: hidden;
+}
+.hobby-card--photo .hobby-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(10%) contrast(1.05);
+    display: block;
+}
+.hobby-card--photo .hobby-title,
+.hobby-card--photo .hobby-desc {
+    padding-left: 24px;
+    padding-right: 24px;
+}
+.hobby-card--photo .hobby-title { margin-top: 20px; }
+.hobby-card--photo .hobby-desc { padding-bottom: 24px; }
+.hobby-title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.3rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin: 0 0 10px;
+}
+.hobby-desc {
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.75);
+    margin: 0;
+}
+
+/* ============ Travel chips (Over mij page) ============ */
+.travel-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 20px;
+}
+.travel-chip {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--surface);
+    border: 1px solid var(--surface-line);
+    padding: 12px 18px;
+    min-width: 0;
+}
+.travel-flag {
+    font-size: 1.3rem;
+    line-height: 1;
+}
+.travel-city {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--white);
+}
+.travel-country {
+    font-size: 0.8rem;
+    color: var(--taupe);
+}
+
+/* ============ Travel photo gallery (Over mij page) ============ */
+.travel-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+    gap: 14px;
+    margin-top: 24px;
+}
+.travel-photo-card {
+    position: relative;
+    height: 190px;
+    overflow: hidden;
+    border: 1px solid var(--surface-line);
+    background: var(--surface);
+}
+.travel-photo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(10%) contrast(1.05);
+    display: block;
+}
+.travel-photo-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,0.82) 100%);
+    pointer-events: none;
+}
+.travel-photo-label {
+    position: absolute;
+    left: 12px;
+    bottom: 10px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 0.95rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--white);
+}
+.travel-photo-flag { font-size: 1.05rem; line-height: 1; }
+.travel-more-label {
+    margin-top: clamp(32px, 5vh, 48px);
+    margin-bottom: 0;
+    color: var(--taupe);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* ============ Closing CTA (Over mij page) ============ */
+.cta-section .lede { max-width: 52ch; }
+.cta-button {
+    display: inline-flex;
+    flex-wrap: wrap;
+    max-width: 100%;
+    align-items: center;
+    gap: 10px;
+    margin-top: 24px;
+    padding: 14px 24px;
+    background: var(--blue);
+    color: var(--white);
+    text-decoration: none;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    transition: background 0.25s ease;
+}
+.cta-button:hover, .cta-button:focus-visible {
+    background: #0288d8;
+}
+.cta-button .arrow { transition: transform 0.25s ease; }
+.cta-button:hover .arrow, .cta-button:focus-visible .arrow { transform: translateX(4px); }
+
+/* ============ Contact list (homepage) ============ */
+.contact-list {
+    margin-top: clamp(24px, 4vh, 40px);
+    max-width: 640px;
+    border-top: 1px solid var(--surface-line);
+}
+.contact-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 4px;
+    border-bottom: 1px solid var(--surface-line);
+    text-decoration: none;
+    color: var(--white);
+    transition: color 0.2s ease;
+}
+.contact-row:hover, .contact-row:focus-visible {
+    color: var(--blue);
+}
+.contact-index {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 0.95rem;
+    color: var(--taupe);
+    flex-shrink: 0;
+    width: 24px;
+}
+.contact-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--blue);
+    color: var(--white);
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 999px;
+    flex-shrink: 0;
+    width: 96px;
+    text-align: center;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+.contact-row:hover .contact-label, .contact-row:focus-visible .contact-label {
+    background: var(--white);
+    color: var(--blue);
+}
+.contact-value {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: clamp(1rem, 2.4vw, 1.3rem);
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+.contact-row .arrow {
+    color: var(--blue);
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+}
+.contact-row:hover .arrow, .contact-row:focus-visible .arrow { transform: translateX(6px); }
+
+@media (max-width: 480px) {
+    .contact-row { flex-wrap: wrap; }
+    .contact-value { width: 100%; order: 3; }
+}
+
 /* ============ Footer ============ */
 .footer {
     padding: 28px var(--edge) 40px;
