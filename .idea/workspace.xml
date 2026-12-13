@@ -4,13 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e5886413-0ee2-4695-b90e-e377a3c048d5" name="Changes" comment="nog afbeeldingen toegevoegd ook geherorganiseert contacten toegevoegt en gewerkt aan de laatste dingen van mijn Overmij pagina">
+    <list default="true" id="e5886413-0ee2-4695-b90e-e377a3c048d5" name="Changes" comment="Heb de header van de Homepagina  afgewerkt en zo veel mogelijk gelijk gebleven aan de lay-out van mijn visite kaart.">
+      <change afterPath="$PROJECT_DIR$/Assets/IMG_9805.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Index.html" beforeDir="false" afterPath="$PROJECT_DIR$/Index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Overmij.html" beforeDir="false" afterPath="$PROJECT_DIR$/Overmij.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Projecten.html" beforeDir="false" afterPath="$PROJECT_DIR$/Projecten.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Style.css" beforeDir="false" afterPath="$PROJECT_DIR$/Style.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WerkErv.html" beforeDir="false" afterPath="$PROJECT_DIR$/WerkErv.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,8 +26,8 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="JavaScript File" />
-        <option value="HTML File" />
         <option value="CSS File" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -48,6 +47,9 @@
     &quot;accountId&quot;: &quot;63004a97-57e6-47bb-b510-72577b6b3b6f&quot;
   }
 }</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 8
 }</component>
@@ -161,6 +163,12 @@
       <workItem from="1784882140041" duration="7168000" />
       <workItem from="1785267917947" duration="2967000" />
       <workItem from="1785433975901" duration="4275000" />
+      <workItem from="1790698397061" duration="608000" />
+      <workItem from="1794850133831" duration="165000" />
+      <workItem from="1795353735131" duration="434000" />
+      <workItem from="1795354192328" duration="238000" />
+      <workItem from="1795535768832" duration="2000" />
+      <workItem from="1797164813634" duration="7370000" />
     </task>
     <task id="LOCAL-00001" summary="Eerste elementen geplaatst van patroone achtergrond tot gegevens en achtergrond kluer .">
       <option name="closed" value="true" />
@@ -329,7 +337,8 @@
     <MESSAGE value="Responsiviteit gefixt en ook Werkervaring begin aangewerkt" />
     <MESSAGE value="Over mij pagina grotendeels afgewerkt foto's toegevoegd" />
     <MESSAGE value="nog afbeeldingen toegevoegd ook geherorganiseert contacten toegevoegt en gewerkt aan de laatste dingen van mijn Overmij pagina" />
-    <option name="LAST_COMMIT_MESSAGE" value="nog afbeeldingen toegevoegd ook geherorganiseert contacten toegevoegt en gewerkt aan de laatste dingen van mijn Overmij pagina" />
+    <MESSAGE value="Heb de header van de Homepagina  afgewerkt en zo veel mogelijk gelijk gebleven aan de lay-out van mijn visite kaart." />
+    <option name="LAST_COMMIT_MESSAGE" value="Heb de header van de Homepagina  afgewerkt en zo veel mogelijk gelijk gebleven aan de lay-out van mijn visite kaart." />
   </component>
   <component name="github-copilot-workspace">
     <instructionFileLocations>
