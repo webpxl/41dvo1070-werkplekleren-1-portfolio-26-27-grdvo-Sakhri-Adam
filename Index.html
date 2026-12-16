@@ -1,87 +1,241 @@
+<!-- Pas teksten en links hier aan. Foto's staan in de map images. -->
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-
-    <title>Adam Sakhri – Portfolio Digitale Vormgeving</title>
+    <!-- Pagina-instellingen en koppeling met het aparte stylesheet. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adam Sakhri - Portfolio</title>
     <link rel="stylesheet" href="Style.css">
 </head>
 <body>
+    <!-- Smalle naam- en studierichtingbalk links. -->
+    <aside class="side-bar" aria-hidden="true">
+        <span>Adam Sakhri · Digitale Vormgeving · PXL Hasselt</span>
+    </aside>
 
-<a class="skip-link" href="#main">Naar de inhoud</a>
+    <!-- Vaste navigatie met links naar de onderdelen op deze pagina. -->
+    <header class="site-header" id="top">
+        <a class="logo" href="#home">ADAM SAKHRI</a>
+        <nav class="site-nav" aria-label="Hoofdnavigatie">
+            <a href="#home">Home</a>
+            <a href="#projecten">Projecten</a>
+            <a href="#over-mij">Over mij</a>
+            <a class="contact-button" href="#contact">Contact</a>
+        </nav>
+    </header>
 
+    <main>
+        <!-- Introductie met foto, naam en korte persoonlijke gegevens. -->
+        <section class="hero" id="home">
+            <figure class="hero-photo">
+                <img src="images/adam.jpg" alt="Adam Sakhri in Venetië">
+            </figure>
+            <div class="hero-content">
+                <h1 class="hero-name">
+                    <span>Adam</span>
+                    <span>Sakhri</span>
+                </h1>
+                <p class="hero-intro">Ik ben een nieuwsgierige student Digitale Vormgeving die graag ideeën omzet in sterke ontwerpen.</p>
+                <dl class="facts">
+                    <div class="fact">
+                        <dt>Geboren</dt>
+                        <dd>22/02/2007</dd>
+                    </div>
+                    <div class="fact">
+                        <dt>Nationaliteit</dt>
+                        <dd>Belg</dd>
+                    </div>
+                    <div class="fact">
+                        <dt>Woonplaats</dt>
+                        <dd>Meerhout 2450</dd>
+                    </div>
+                    <div class="fact">
+                        <dt>School</dt>
+                        <dd>PXL Hasselt</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
 
-<aside class="side-bar" aria-hidden="true">
-    <span>Adam Sakhri &nbsp;·&nbsp; Digitale Vormgeving &nbsp;·&nbsp; PXL Hasselt</span>
-</aside>
-
-<!-- Navigatie -->
-<header class="site-header" id="top">
-    <a class="logo" href="#home">Adam Sakhri</a>
-
-
-    <nav class="site-nav" id="site-nav" aria-label="Hoofdmenu">
-        <a href="#home" class="nav-link">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg>
-            Home
-        </a>
-        <a href="Projecten.html" class="nav-link">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6a2 2 0 012-2h4l2 2h8a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
-            Projecten
-        </a>
-        <a href="WerkErv.html" class="nav-link">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18v12H3zM9 8V5h6v3"/></svg>
-            Werkervaring
-        </a>
-        <a href="Overmij.html" class="nav-link">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
-            Over mij
-        </a>
-        <a href="mailto:adam.sakhri.fn@gmail.com" class="nav-cta">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 7l9 7 9-7"/></svg>
-            Contact
-        </a>
-    </nav>
-</header>
-
-<main id="main">
-
-    <section class="hero" id="home" data-section>
-        <figure class="hero-photo">
-            <img src="Assets/IMG_9805.png" alt="Portret van Adam Sakhri voor een geschilderde muur" width="1170" height="1560" fetchpriority="high">
-        </figure>
-
-        <div class="hero-content">
-            <h1 class="hero-name">
-                <span class="line line-1"><span>Adam</span></span>
-                <span class="line line-2"><span>Sakhri</span></span>
-            </h1>
-
-            <p class="hero-tagline">Student Digitale Vormgeving die ideeën omzet in duidelijke, verzorgde digitale ontwerpen.</p>
-
-            <dl class="facts">
-                <div class="fact">
-                    <dt>Geboren</dt>
-                    <dd>22/02/2007</dd>
+        <!-- Persoonlijke voorstelling en diagrammen voor de hard skills. -->
+        <section class="section about" id="over-mij">
+            <h2>Over mij</h2>
+            <div class="about-grid">
+                <article class="about-block">
+                    <h3>Wie ik ben</h3>
+                    <p>Ik ben 19 jaar en woon in Meerhout. Ik studeer Digitale Vormgeving aan PXL Hasselt. Naast school speel ik graag voetbal, game en teken ik.</p>
+                </article>
+                <article class="about-block">
+                    <h3>Wat mij motiveert</h3>
+                    <p>Ik krijg energie van dingen maken die mensen echt kunnen gebruiken. Nieuwe technieken leren en trots zijn op een goed eindresultaat vind ik belangrijk.</p>
+                </article>
+                <article class="about-block">
+                    <h3>Waarom deze richting</h3>
+                    <p>Mijn interesse in deze sector begon met Scratch. Ik ontdekte dat ik techniek graag combineer met creativiteit. Later wil ik mij verder ontwikkelen in webdesign en digitale vormgeving.</p>
+                </article>
+            </div>
+            <h3 class="skills-title">Vaardigheden</h3>
+            <h4 class="skills-subtitle">Hard skills</h4>
+            <div class="skills-grid">
+                <div class="skill">
+                    <div class="skill-label"><span>HTML</span><strong>3,5/5</strong></div>
+                    <progress value="3.5" max="5" aria-label="HTML: 3,5 op 5">3,5/5</progress>
                 </div>
-                <div class="fact">
-                    <dt>Nationaliteit</dt>
-                    <dd>Belg</dd>
+                <div class="skill">
+                    <div class="skill-label"><span>CSS</span><strong>3,5/5</strong></div>
+                    <progress value="3.5" max="5" aria-label="CSS: 3,5 op 5">3,5/5</progress>
                 </div>
-                <div class="fact">
-                    <dt>Woonplaats</dt>
-                    <dd>Meerhout 2450</dd>
+                <div class="skill">
+                    <div class="skill-label"><span>Java</span><strong>2/5</strong></div>
+                    <progress value="2" max="5" aria-label="Java: 2 op 5">2/5</progress>
                 </div>
-                <div class="fact">
-                    <dt>School</dt>
-                    <dd>PXL Hasselt</dd>
+                <div class="skill">
+                    <div class="skill-label"><span>Figma</span><strong>4/5</strong></div>
+                    <progress value="4" max="5" aria-label="Figma: 4 op 5">4/5</progress>
                 </div>
-            </dl>
+                <div class="skill">
+                    <div class="skill-label"><span>Photoshop</span><strong>3,5/5</strong></div>
+                    <progress value="3.5" max="5" aria-label="Photoshop: 3,5 op 5">3,5/5</progress>
+                </div>
+                <div class="skill">
+                    <div class="skill-label"><span>Illustrator</span><strong>3,5/5</strong></div>
+                    <progress value="3.5" max="5" aria-label="Illustrator: 3,5 op 5">3,5/5</progress>
+                </div>
+                <div class="skill">
+                    <div class="skill-label"><span>InDesign</span><strong>3/5</strong></div>
+                    <progress value="3" max="5" aria-label="InDesign: 3 op 5">3/5</progress>
+                </div>
+            </div>
+            <h4 class="skills-subtitle soft-skills-title">Soft skills</h4>
+            <div class="soft-skills-grid">
+                <svg class="spider-chart" viewBox="0 0 320 320" role="img" aria-labelledby="spider-title spider-description">
+                    <title id="spider-title">Soft skills op vijf</title>
+                    <desc id="spider-description">Empathie 3,5 op 5, kritisch denken 4 op 5, communicatie 5 op 5, sociaal 4 op 5 en probleemoplossend vermogen 3,5 op 5.</desc>
+                    <g class="chart-grid">
+                        <polygon points="160,132.5 186.2,151.5 176.5,184.2 143.5,184.2 133.8,151.5"></polygon>
+                        <polygon points="160,105 212.3,143 193.3,208.2 126.7,208.2 107.7,143"></polygon>
+                        <polygon points="160,77.5 238.4,134.5 210,232.7 110,232.7 81.6,134.5"></polygon>
+                        <polygon points="160,50 264.6,126 224.7,249 95.3,249 55.4,126"></polygon>
+                    </g>
+                    <g class="chart-axes">
+                        <line x1="160" y1="160" x2="160" y2="50"></line>
+                        <line x1="160" y1="160" x2="264.6" y2="126"></line>
+                        <line x1="160" y1="160" x2="224.7" y2="249"></line>
+                        <line x1="160" y1="160" x2="95.3" y2="249"></line>
+                        <line x1="160" y1="160" x2="55.4" y2="126"></line>
+                    </g>
+                    <polygon class="chart-value" points="160,83 243.7,132.8 224.7,249 108.2,231.3 86.8,136.2"></polygon>
+                    <g class="chart-points">
+                        <circle cx="160" cy="83" r="4"></circle>
+                        <circle cx="243.7" cy="132.8" r="4"></circle>
+                        <circle cx="224.7" cy="249" r="4"></circle>
+                        <circle cx="108.2" cy="231.3" r="4"></circle>
+                        <circle cx="86.8" cy="136.2" r="4"></circle>
+                    </g>
+                </svg>
+                <ul class="soft-skills-list">
+                    <li><span>Empathie</span><strong>3,5/5</strong></li>
+                    <li><span>Kritisch denken</span><strong>4/5</strong></li>
+                    <li><span>Communicatie</span><strong>5/5</strong></li>
+                    <li><span>Sociaal</span><strong>4/5</strong></li>
+                    <li><span>Probleemoplossend vermogen</span><strong>3,5/5</strong></li>
+                </ul>
+            </div>
+        </section>
 
-        </div>
-    </section>
+        <!-- Projectafbeeldingen en korte beschrijvingen; pas voorbeelden gerust aan. -->
+        <section class="section projects" id="projecten">
+            <h2>Projecten</h2>
+            <div class="project-grid">
+                <article class="project-card">
+                    <a class="project-image" href="images/project1.jpg" target="_blank" rel="noopener">
+                        <img src="images/project1.jpg" alt="Persoonlijk Adam Sakhri-monogram">
+                    </a>
+                    <div class="project-info">
+                        <p class="project-year">2025–2026</p>
+                        <h3>Persoonlijk Logo</h3>
+                        <p>Een herkenbaar monogram met mijn initialen, uitgewerkt als onderdeel van mijn persoonlijke huisstijl.</p>
+                        <a class="project-link" href="images/project1.jpg" target="_blank" rel="noopener">Bekijk project</a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <a class="project-image" href="images/project2.jpg" target="_blank" rel="noopener">
+                        <img src="images/project2.jpg" alt="Logo-ontwerp voor SAL Mund">
+                    </a>
+                    <div class="project-info">
+                        <p class="project-year">2025–2026</p>
+                        <h3>SALM und</h3>
+                        <p>Een sportief woordmerk met een voetbalaccent. De stevige letters geven het logo een duidelijke uitstraling.</p>
+                        <a class="project-link" href="images/project2.jpg" target="_blank" rel="noopener">Bekijk project</a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <a class="project-image project-image--matchday" href="images/project3.jpg" target="_blank" rel="noopener">
+                        <img src="images/project3.jpg" alt="Voetbalposter met de tekst Next Match">
+                    </a>
+                    <div class="project-info">
+                        <p class="project-year">2025–2026</p>
+                        <h3>Match poster</h3>
+                        <p>Een opvallende voetbalposter die wedstrijdinformatie combineert met een dynamische foto en grote typografie.</p>
+                        <a class="project-link" href="images/project3.jpg" target="_blank" rel="noopener">Bekijk project</a>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-</main>
+        <!-- Contactgegevens en een formulier dat de e-mailapp opent. -->
+        <section class="section contact" id="contact">
+            <h2>Neem contact met me op</h2>
+            <p class="contact-intro">Heb je een vraag, een project of een stageplek? Stuur me gerust een bericht.</p>
+            <div class="contact-layout">
+                <div class="contact-details">
+                    <a href="mailto:adam.sakhri.fn@gmail.com">
+                        <span>E-mail</span>
+                        <strong>adam.sakhri.fn@gmail.com</strong>
+                    </a>
+                    <a href="tel:+32492436359">
+                        <span>Telefoon</span>
+                        <strong>+32 492 43 63 59</strong>
+                    </a>
+                    <!-- Vervang deze algemene links door je persoonlijke profieladressen. -->
+                    <a href="https://www.linkedin.com/">
+                        <span>LinkedIn</span>
+                        <strong>Bekijk LinkedIn</strong>
+                    </a>
+                    <a href="https://www.instagram.com/">
+                        <span>Instagram</span>
+                        <strong>Bekijk Instagram</strong>
+                    </a>
+                    <div class="contact-place">
+                        <span>Woonplaats</span>
+                        <strong>Meerhout 2450</strong>
+                    </div>
+                </div>
+                <form class="contact-form" action="mailto:adam.sakhri.fn@gmail.com" method="post" enctype="text/plain">
+                    <label for="naam">Naam</label>
+                    <input id="naam" name="naam" type="text" required>
 
+                    <label for="email">E-mailadres</label>
+                    <input id="email" name="email" type="email" required>
 
+                    <label for="bericht">Bericht</label>
+                    <textarea id="bericht" name="bericht" rows="5" required></textarea>
+
+                    <button type="submit">Verstuur bericht</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Het jaartal wordt ingevuld door het kleine script in Script.js. -->
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Adam Sakhri</p>
+        <a class="footer-logo" href="#top" aria-label="Adam Sakhri, terug naar boven">
+            <img src="Assets/Personal%20logo.png" alt="Logo van Adam Sakhri">
+        </a>
+        <a href="#top">Terug naar boven</a>
+    </footer>
+    <script src="Script.js"></script>
 </body>
 </html>

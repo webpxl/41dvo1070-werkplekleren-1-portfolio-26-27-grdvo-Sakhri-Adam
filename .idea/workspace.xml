@@ -3,13 +3,22 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="e5886413-0ee2-4695-b90e-e377a3c048d5" name="Changes" comment="Heb de header van de Homepagina  afgewerkt en zo veel mogelijk gelijk gebleven aan de lay-out van mijn visite kaart.">
-      <change afterPath="$PROJECT_DIR$/Assets/IMG_9805.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Personal logo.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Index.html" beforeDir="false" afterPath="$PROJECT_DIR$/Index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Projecten.html" beforeDir="false" afterPath="$PROJECT_DIR$/Projecten.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OverMij.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Overmij.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Projecten.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Projecten.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Script.js" beforeDir="false" afterPath="$PROJECT_DIR$/Script.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Style.css" beforeDir="false" afterPath="$PROJECT_DIR$/Style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WerkErv.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Werkervaring.css" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -168,7 +177,8 @@
       <workItem from="1795353735131" duration="434000" />
       <workItem from="1795354192328" duration="238000" />
       <workItem from="1795535768832" duration="2000" />
-      <workItem from="1797164813634" duration="7370000" />
+      <workItem from="1797164813634" duration="9101000" />
+      <workItem from="1797429440129" duration="8593000" />
     </task>
     <task id="LOCAL-00001" summary="Eerste elementen geplaatst van patroone achtergrond tot gegevens en achtergrond kluer .">
       <option name="closed" value="true" />
@@ -314,7 +324,15 @@
       <option name="project" value="LOCAL" />
       <updated>1785270661856</updated>
     </task>
-    <option name="localTasksCounter" value="19" />
+    <task id="LOCAL-00019" summary="Heb de header van de Homepagina  afgewerkt en zo veel mogelijk gelijk gebleven aan de lay-out van mijn visite kaart.">
+      <option name="closed" value="true" />
+      <created>1797175528921</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1797175528921</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
